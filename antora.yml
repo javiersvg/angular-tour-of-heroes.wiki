@@ -1,0 +1,6 @@
+# Descriptor of the common Antora module that contains just a landing page for the whole documentation site
+name: heroes-client
+title: Heroes client
+version: 0.0.1
+prerelease: true
+start_page: ROOT:Heroes.adoc
